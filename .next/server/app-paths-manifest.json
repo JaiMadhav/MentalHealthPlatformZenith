@@ -1,0 +1,22 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/breathe/page": "app/breathe/page.js",
+  "/comfort/page": "app/comfort/page.js",
+  "/emotion/[emotion]/page": "app/emotion/[emotion]/page.js",
+  "/emergency/page": "app/emergency/page.js",
+  "/firstaid/page": "app/firstaid/page.js",
+  "/firstaid/[topic]/page": "app/firstaid/[topic]/page.js",
+  "/hope-circle/page": "app/hope-circle/page.js",
+  "/grounding/page": "app/grounding/page.js",
+  "/hope-helper/page": "app/hope-helper/page.js",
+  "/intro/page": "app/intro/page.js",
+  "/kids/comfort/page": "app/kids/comfort/page.js",
+  "/kids/drawing/page": "app/kids/drawing/page.js",
+  "/kids/page": "app/kids/page.js",
+  "/kids/sounds/page": "app/kids/sounds/page.js",
+  "/kids/stars/page": "app/kids/stars/page.js",
+  "/kids/stories/page": "app/kids/stories/page.js",
+  "/kids/videos/page": "app/kids/videos/page.js",
+  "/page": "app/page.js",
+  "/tools/page": "app/tools/page.js"
+}

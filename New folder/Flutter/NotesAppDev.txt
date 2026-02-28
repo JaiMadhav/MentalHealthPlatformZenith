@@ -1,0 +1,65 @@
+Flutter--> Cross Platform (write code once and reuse for diff platforms)
+
+Flutter Architecture (EVERYTHING IN FLUTTER IS A WIDGET AND IT IS ALL ABOUT CREATING WIDGET TREE)
+- Widget Tree
+- Platform Differences
+- UI + Logic as Tags
+- It is possible that u may want the same widget to be shown differently in Android and IOS (use android or ios folder for that)
+
+Widget Tree Ex:
+Parent->Child
+
+ROADMAP
+
+1. DART (UI + LOGIC) Bhai in web dev UI (CSS) LOGIC (JS) but here only one DART
+2. FLUTTER
+3. FIREBASE
+
+
+.idea
+- Contains code editor's project related settings specific files
+- no need to make manual changes here
+- project specific (managed by ide)
+
+android
+- android ke liye specific code agar daalna hai
+- if u need to write any android specific code do it here 
+
+ios
+- ios ke liye specific code agar daalna hai
+- if u need to write any ios specific code do it here 
+
+build
+- contains output generated when u build or run the flutter project
+
+lib (most imp folder)
+- main folder where u will write up all Flutter app related codes
+- initially it will contain only main.dart which is the entry point for Flutter app
+
+test
+- contains any testing related code that u write
+- add tests/test cases here
+
+.gitignore
+- git specific file
+- to include/exclude any files/folders as ur need
+
+.metadata, pubspec.lock (do not make any manual changes)
+
+pubspec.yaml (2nd most imp folder)
+- to add external dependencies (external packages, image assets, font files, app versions, etc.)
+
+README.md
+- markdown format file used to describe ur project in git repository
+- u can write specific things like what ur project does or 
+  how to use certain libraries in it
+
+
+DART
+- ui + logic only here
+- focused on frontend UI development
+- oops and strongly typed
+- use of async and await for asynchronous programming (love babbar)
+- when u are coding ur program dart uses jit compiler
+- when u want everybody to use ur program dart uses aot compiler
+

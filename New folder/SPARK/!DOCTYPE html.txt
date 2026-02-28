@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+/* accessing elements
+#ID, .CLASS, TAG
+document.getelementbyid(id),classname(),tagname()
+document.queryselector(#id)
+document.queryselectorall(#id)
+
+button=$0
+*/
+
+/*
+update existing element
+ get/set elements
+button.innerhtml
+button.innerhtml='<p></p>'
+*/
+
+element lo phir modify karo
+
+ele.setattribut('','') for css 
+
+let ele = document.createelement('h1');
+
+ele.textcontent='';
+
+parent-child
+button.appendchild(ele);
+
+button.insertadjacentelement('beforebegin',ele) before/after begin/end
+
+button.removechild(ele)
+
+
+
+
+eventts
+ monitorevents(document)
+
+ event , event target(element), event listener(event action)
+
+
+ ele.add/removeeventlistener(eventtype, function)

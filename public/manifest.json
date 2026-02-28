@@ -1,0 +1,28 @@
+{
+  "name": "ZENSAFE - Emotional First Aid",
+  "short_name": "ZENSAFE",
+  "description": "Calm support during difficult times. You are safe here.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8f4f8",
+  "theme_color": "#a8d5ba",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "categories": ["health", "wellness", "lifestyle"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Breathe",
+      "short_name": "Breathe",
+      "description": "Quick breathing exercise",
+      "url": "/breathe"
+    },
+    {
+      "name": "Emergency",
+      "short_name": "Emergency",
+      "description": "Emergency help and safety",
+      "url": "/emergency"
+    }
+  ]
+}

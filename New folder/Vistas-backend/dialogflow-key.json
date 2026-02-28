@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "vistasassistant-glik",
+  "private_key_id": "76fb6838083e599a6a1e9fc502405e69e1cd4409",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCm5J9P4Ec1Gq0V\n5Ey0r2I8ZqT5SBC9qZetqmsgQio+YcyUnGqdtiClfgTU8nXBp9tZp00V2BFRVIT3\nnM1dVg8D/DpYeoTybR9QHLe8Nb9zz/3tIPEQsXpJZSDQJQrx3W0Crlk0PLK6wXk7\nJJHQKqeKhcOUO/Fo+BoLsnRlL+3IJ/3uFyeP5uOKhgCiGc1BV6pRmpFkH0qn/Q07\neRzvq9gsUuhz9pkQohCJBMWrOHibVdHm/z+gcI5Ub3RzVmjU40yFl1UWZ3/dmZN3\n3BdPGDPBeSkHRFG0UUQ80In+ewUSCPXn1E7ckuUMj+VEn54Fb9N1QUMJa8Ek2dui\nyg7AJHhXAgMBAAECggEAEy1cy7uPHcsIQzu4lLU9Kd5MQVjGk69T0+DWmR5WkanV\n7ZMLrT5VrK6OX5R8yNlA8KGzeeRvblOynmv7gn4hEOmAICqenDzDHFwwa1rBunfB\nSz49ym1FCqn+20FmaznGYkh7zO+B73PL5RU5VseP+PA7SQ1E8DWSHfCjmfz9QG0o\nZuV5HWlxMn8GtCKXZZF42sjxxjJEvNyREDaJWyKqO/bi9nn69c9WHMTfUwrN3Qzp\nFtoMXFI82AwDNHXbIrzwYB4WmBpoVLHM4d7Axth68LK8nLcb9xAZQWA5ENldSnlv\nWo1TpPPW85h1Fj62SYfFmn2U463bxvekNbikyxDaAQKBgQDcW/vkB/Y26cqoCgpl\nL85hwm8v2FPaZiWmWXzPiToT4b6RKM4GnRT8X2mz7DqczzFTydv8FWxjc9XYmW7O\n/9gc2KtgKsfsYKp+knRuC9YipaZ1gRoFKao+f7WLN5biWEgBe7ZuQLr/fVzvnkCZ\nq1oa8XjcqKspTqEY8j0emeLznQKBgQDB4tvOrHn3007LnS7sgUe0j9VhCAf8Ekuw\nDrC8e231Si3CiIr4iDtzHc9q3AS3oeUwwDQydx7evjbHWQ2ByhKDiZ6su4tBY2Ns\ntA67kLjw4yd2FLlqJ/nd+7IHQwBNBSDkg2+01lTFwocm07/E+mw7VrYcADSlRT6L\ne1q46D1bgwKBgQCq1cUaq/F98RJj5CTa/Y0KzSpV9WhM0RQvOwFABCs6brDG6NOQ\n3QcAARh5nJJ0L00WoFAjxpgZIhyPp6P4ZvCsrG1wSLplzytepTwOdK62faXnQwdh\nKUQK4AdmvtoC8F4iiD6OizBuEkqSmiWK/QUGDl6c80Z+566NIH+x0avZIQKBgE8m\nT1lFq9zx1F7m4fsGo8EgXpln7+qFhYRv2tJ3COJzz850c1cWNj6+Uqhq/ToBy1Bl\nhml7m4yO1kn3Hr53QauVCMO3JBgjfLkpoEINyJH+CWP4/eBKRYTLdVflkD/g8haX\nWYjXXnAFA6tkEgtVt81ZjqpLozI83FWQm+6UUEgFAoGBAKo1Kv5sprJPoZMLcJoB\nOxsLJt6Pq+Tj1nzxhHJP7T6U+XkNqJNeIw51OiHJzcuusx1ZaL9X+b6WqI353c1S\n9PKzO0szosSSXQPkel/axn3DD8r+tJE2rGtArr8eU562JScaHLsbJ5hllcPYV+pI\nwchfmiVn1hUzlGCK58tcJvQ+\n-----END PRIVATE KEY-----\n",
+  "client_email": "hackquest@vistasassistant-glik.iam.gserviceaccount.com",
+  "client_id": "112338286146530488837",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/hackquest%40vistasassistant-glik.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
